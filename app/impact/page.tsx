@@ -8,12 +8,14 @@ import RevealImage from "@/components/motion/RevealImage";
 import CTABand from "@/components/CTABand";
 import Counter from "@/components/motion/Counter";
 import { STORIES, STATS } from "@/lib/content";
+import { ARCHIVE, ARCHIVE_METHOD } from "@/lib/archive";
+import ProgrammeArchive from "@/components/impact/ProgrammeArchive";
 import { IMG } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Impact Stories",
   description:
-    "Five people, five programmes — what changed, in their own terms rather than ours.",
+    "Five people, five programmes — what changed, in their own terms rather than ours — plus the full archive of skilling programmes delivered from 2020 to 2026.",
 };
 
 export default function ImpactPage() {
@@ -143,6 +145,31 @@ export default function ImpactPage() {
                 Read how the five-year test works →
               </Link>
             </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <ProgrammeArchive programmes={ARCHIVE} index="07" />
+
+      {/* how the archive figures are counted */}
+      <section className="bg-sky-50 py-24 md:py-32">
+        <div className="shell grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <SectionHeading
+              index="08"
+              eyebrow="How we count"
+              title="Clear criteria, clearly stated."
+              sub="Credibility comes from stating the limits."
+            />
+          </div>
+          <div className="space-y-6 text-[1.05rem] leading-[1.75] text-ink-70 lg:col-span-6 lg:col-start-7">
+            {ARCHIVE_METHOD.map((m, i) => (
+              <Reveal key={m.k} delay={i * 0.06}>
+                <p>
+                  <span className="font-medium text-ink">{m.k}</span> {m.v}
+                </p>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>
