@@ -59,7 +59,7 @@ const DIRECTION_1: HomeCopy = {
       "Since 2014, BroadArks Foundation has partnered with communities and corporate leaders to deliver ground-level CSR programmes. We design, implement, and transition self-sustaining projects across underserved regions ensuring full compliance, complete transparency, and measurable social impact.",
     primary: { href: "/contact", label: "Partner with us" },
     secondary: { href: "/impact", label: "Explore our impact" },
-    badge: { value: "128,000+", label: "Lives impacted" },
+    badge: { value: "25,000+", label: "Lives impacted" },
   },
 
   ticker: [
@@ -109,7 +109,7 @@ const DIRECTION_1: HomeCopy = {
     sub:
       "Accountability in numbers. Every CSR rupee invested with BroadArks Foundation is tracked for maximum ground impact and long-term sustainability.",
     items: [
-      { value: 128000, suffix: "+", label: "Lives impacted", note: "Sustainable change across education, healthcare, and livelihoods since 2014." },
+      { value: 25000, suffix: "+", label: "Lives impacted", note: "Sustainable change across education, healthcare, and livelihoods since 2014." },
       { value: 412, suffix: "", label: "Villages & wards", note: "Active CSR delivery across 9 states with strong local footprints in regions like Madhya Pradesh." },
       { value: 63, suffix: "", label: "Daily learning centres", note: "Operational hubs driving primary education and youth skill creation every day." },
       { value: 91, suffix: "%", label: "Direct field allocation", note: "91 paise of every rupee goes straight into ground-level execution and community projects." },
@@ -181,7 +181,7 @@ const DIRECTION_2: HomeCopy = {
       "Real change happens when communities lead their own growth. BroadArks Foundation works alongside families in underserved regions across India to strengthen learning, healthcare, and employment opportunities. We build the tools, nurture local leadership, and hand over sustainable systems that thrive for generations.",
     primary: { href: "/donate", label: "Support our work" },
     secondary: { href: "/work", label: "See how we work" },
-    badge: { value: "128,000+", label: "Lives touched" },
+    badge: { value: "25,000+", label: "Lives touched" },
   },
 
   ticker: [
@@ -230,7 +230,7 @@ const DIRECTION_2: HomeCopy = {
     title: "Our impact in numbers.",
     sub: "Behind every statistic is a real story, a community transformed, and a promise kept.",
     items: [
-      { value: 128000, suffix: "+", label: "Lives touched", note: "Creating real opportunities for families and youth across India since 2014." },
+      { value: 25000, suffix: "+", label: "Lives touched", note: "Creating real opportunities for families and youth across India since 2014." },
       { value: 412, suffix: "", label: "Villages & wards", note: "Deep grassroots connections across 9 states, starting right from our roots in Madhya Pradesh." },
       { value: 63, suffix: "", label: "Learning & skill hubs", note: "Daily spaces where children study, youth learn job skills, and families gather." },
       { value: 91, suffix: "%", label: "Straight to the field", note: "91% of every donation goes directly into hands-on community work." },
