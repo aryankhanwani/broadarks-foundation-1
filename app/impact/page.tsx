@@ -36,7 +36,7 @@ export default function ImpactPage() {
           {STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.08}>
               <p className="numeral text-[2.5rem] text-brand">
-                <Counter to={s.value} suffix={s.suffix} />
+                <Counter to={s.value} suffix={s.suffix} group />
               </p>
               <p className="mt-3 text-[0.95rem] text-ink">{s.label}</p>
               <p className="text-sm text-ink-50">{s.note}</p>

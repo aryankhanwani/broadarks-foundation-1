@@ -16,7 +16,7 @@ export type ArchiveProgramme = {
 
 /** Headline figures, each worded for the verification behind it. */
 export const ARCHIVE_OUTCOMES = [
-  { value: 48000, suffix: "+", label: "People trained", note: "Hands-on execution across all 6 verticals" },
+  { value: 25000, suffix: "+", label: "People trained", note: "Hands-on execution across all 6 verticals" },
   { value: 210, suffix: "+", label: "Training centres", note: "Permanent facilities, mobile units and on-site setups" },
   { value: 86, suffix: "%", label: "Placement rate", note: "Verified 90 days after certification" },
   { value: 19, suffix: "", label: "States covered", note: "From Meghalaya to Karnataka" },

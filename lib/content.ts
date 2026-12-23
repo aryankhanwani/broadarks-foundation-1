@@ -37,7 +37,7 @@ export const NAV = [
 ];
 
 export const STATS = [
-  { value: 128, suffix: "K+", label: "Lives touched", note: "since 2014" },
+  { value: 25000, suffix: "+", label: "Lives touched", note: "since 2014" },
   { value: 412, suffix: "", label: "Villages & wards", note: "across 9 states" },
   { value: 63, suffix: "", label: "Learning centres", note: "running daily" },
   { value: 91, suffix: "%", label: "Of every rupee", note: "reaches the field" },
